@@ -43,8 +43,13 @@ item using it. Say this before saving, and say which containers use the model.
 - There is no tool to delete a model. A model created by mistake stays in the
   instance. Confirm the name, reference name and fields with the user before the
   first save.
+- A content model is either a list (many items, like blog posts) or a single item
+  (one item, like site settings). Ask if it isn't clear, and pass `contentType`
+  (`"list"` or `"single-item"`) when you create it. On an existing model leave
+  `contentType` out, so it keeps its type.
 - After creating a content model, create a container for it with `save_container`
-  so editors can add items.
+  so editors can add items. Leave `modelTypeID` out and the container takes the
+  model's type.
 
 ## Field rules
 
