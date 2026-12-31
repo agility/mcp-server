@@ -34,7 +34,8 @@ with your Agility account, and your assistant can work with the instances you al
 [![Install in VS Code Insiders](https://img.shields.io/badge/Install%20in-VS%20Code%20Insiders-24B47E?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=agility-cms&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.agilitycms.com%2Fapi%2Fmcp%22%7D&quality=insiders)
 [![Install in Cursor](https://img.shields.io/badge/Install%20in-Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.com/en/install-mcp?name=agility-cms&config=eyJ1cmwiOiJodHRwczovL21jcC5hZ2lsaXR5Y21zLmNvbS9hcGkvbWNwIn0%3D)
 [![Install in LM Studio](https://img.shields.io/badge/Install%20in-LM%20Studio-4F46E5?style=for-the-badge)](https://lmstudio.ai/install-mcp?name=agility-cms&config=eyJ1cmwiOiJodHRwczovL21jcC5hZ2lsaXR5Y21zLmNvbS9hcGkvbWNwIn0%3D)
-[![Add to ChatGPT](https://img.shields.io/badge/Add%20to-ChatGPT-10A37F?style=for-the-badge)](https://chatgpt.com/settings/plugins-settings/plugin_asdk_app_6a67c713303881918a19fde42b09777f)
+[![Add to ChatGPT](https://img.shields.io/badge/Add%20to-ChatGPT-10A37F?style=for-the-badge)](https://chatgpt.com/plugins/plugin_asdk_app_6aed0ba07b0881919d817a94fbe4ff2a)
+[![Get it from Microsoft Marketplace](https://img.shields.io/badge/Get%20it%20from-Microsoft%20Marketplace-0078D4?style=for-the-badge)](https://marketplace.microsoft.com/en-us/product/WA200013212)
 [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.com/marketplace/connectors/agility-cms)
 
 ### Every supported client
@@ -45,10 +46,10 @@ with your Agility account, and your assistant can work with the instances you al
 | **Cursor** | One-click badge above, or Settings → **MCP** → **Add new MCP server** → **HTTP** |
 | **LM Studio** | One-click badge above |
 | **Claude Code** | `claude mcp add --transport http "Agility-CMS" https://mcp.agilitycms.com/api/mcp` |
-| **Claude** (desktop & web) | **Official connector** — Customize → **Connectors** → **Discover** → search *Agility CMS* → **Connect** |
+| **Claude** (desktop & web) | **Official** — Customize → **Connectors** → **Discover** → search *Agility CMS* → **Connect** |
 | **Claude plugin** (connector + skills) | `claude plugin marketplace add agility/mcp-server` then `claude plugin install agility-cms@agility` |
-| **ChatGPT** | **[Agility CMS in ChatGPT's plugin directory](https://chatgpt.com/settings/plugins-settings/plugin_asdk_app_6a67c713303881918a19fde42b09777f)** — add it and sign in |
-| **Microsoft 365 Copilot** | Coming soon — in Microsoft's review |
+| **ChatGPT** | **Official** — **[Agility CMS in ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6aed0ba07b0881919d817a94fbe4ff2a)** — add it and sign in |
+| **Microsoft 365 Copilot** | **Official** — **[Agility CMS in Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/WA200013212)** — an admin installs and enables it, then each person turns on Agility CMS as a source in Copilot |
 | **Codex** | `codex mcp add agility-cms --url https://mcp.agilitycms.com/api/mcp` then `codex mcp login agility-cms` |
 | **Goose** | Settings → **Extensions** → add a remote (streamable HTTP) extension with the endpoint |
 | **Windsurf** | Settings → **Cascade** → **MCP servers** → add the endpoint |
@@ -169,7 +170,7 @@ Or in `~/.gemini/settings.json`:
 ### ChatGPT
 
 Agility CMS is in ChatGPT's plugin directory:
-<https://chatgpt.com/settings/plugins-settings/plugin_asdk_app_6a67c713303881918a19fde42b09777f>. Add it, then sign
+<https://chatgpt.com/plugins/plugin_asdk_app_6aed0ba07b0881919d817a94fbe4ff2a>. Add it, then sign
 in to Agility when prompted. On a Business, Enterprise or Edu workspace your admin may need to
 enable it first.
 
@@ -178,7 +179,10 @@ mode**, then **Create** an app with the endpoint above and OAuth.
 
 ### Microsoft 365 Copilot
 
-Coming soon. Agility CMS for Microsoft 365 Copilot is in Microsoft's review.
+Agility CMS is in Microsoft Marketplace:
+<https://marketplace.microsoft.com/en-us/product/WA200013212>. A Microsoft 365 admin installs it
+there and enables it for the organization. Each person then turns on **Agility CMS** as a source in
+Copilot and signs in with their own Agility account.
 
 ### Codex
 
@@ -243,9 +247,10 @@ permissions decide what the assistant can see and change. There is no shared or 
   Plugins**, finds **Agility CMS**, and sets its installation policy to *Available* or *Installed*,
   workspace-wide or per role (Enterprise and Edu). The Agility CMS app must be enabled under
   **Workspace settings → Apps** too.
-- **Microsoft 365 Copilot (coming soon):** once approved, a Microsoft 365 admin turns it on under
-  **Copilot → Connectors** in the admin center and rolls it out to everyone or to chosen users and
-  groups.
+- **Microsoft 365 Copilot:** a Microsoft 365 admin installs
+  [Agility CMS from Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/WA200013212) and enables it for the organization. Each
+  person then turns on **Agility CMS** as a source in Copilot and signs in with their own Agility
+  account.
 - **VS Code and GitHub Copilot:** check the [VS Code config](#vs-code-github-copilot) into a
   repository as `.vscode/mcp.json`. GitHub Enterprise admins who restrict MCP servers can allow
   `https://mcp.agilitycms.com/*`, or use the GitHub MCP Registry, where Agility CMS is listed.
